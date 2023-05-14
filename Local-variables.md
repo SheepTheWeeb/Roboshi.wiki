@@ -15,3 +15,9 @@ Modify options -> Add VM options
 
 Insert the token into the VM options textbox:
 `-DdiscordBotToken=<token>`
+
+## Properties
+Use the property files in the resources folder:
+e.g. application-local.properties for local environment
+
+Note: These get pushed to repository. Don't store secrets in here.

@@ -1,4 +1,6 @@
 # Screen
+Screen is a program that you can use to manage processes.
+
 ## Commands
 - See all Screen processes:
 `screen -ls`

@@ -25,3 +25,5 @@ docker run --name roboshi -d \
 - Cleanup unused images: 
 `docker image prune`
 
+- Cleanup old docker versions, images and containers:
+`docker system prune -a -f`
